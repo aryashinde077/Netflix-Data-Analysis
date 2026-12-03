@@ -43,7 +43,7 @@ This project provides insights into Netflix's content library through data analy
 ![Movies vs TV Shows](Screenshot%202026-12-03%20192320.png))
 
 ### 2. Top 10 Countries on Netflix
-![Top 10 Countries](YOUR_IMAGE_FILENAME_2)
+![Top 10 Countries](Screenshot%202026-12-03%20192407.png)
 
 ### 3. Netflix Content Release Trends
 ![Content Release Trends](YOUR_IMAGE_FILENAME_3)
