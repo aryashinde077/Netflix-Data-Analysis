@@ -49,4 +49,4 @@ This project provides insights into Netflix's content library through data analy
 ![Content Release Trends](Screenshot%202026-12-03%20192437.png)
 
 ### 4. Top 10 Netflix Genres
-![Top 10 Genres](YOUR_IMAGE_FILENAME_4)
+![Top 10 Genres](Screenshot%202026-12-03%20192546.png)
