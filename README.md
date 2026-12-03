@@ -40,7 +40,7 @@ This project provides insights into Netflix's content library through data analy
 ## Project Visualizations
 
 ### 1. Movies vs TV Shows on Netflix
-![Movies vs TV Shows](Screenshot 2026-12-03 192320.png)
+![Movies vs TV Shows](Screenshot%2026-12-03 192320.png)
 
 ### 2. Top 10 Countries on Netflix
 ![Top 10 Countries](YOUR_IMAGE_FILENAME_2)
