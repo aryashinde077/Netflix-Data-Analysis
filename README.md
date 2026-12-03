@@ -36,3 +36,17 @@ This project focuses on analyzing Netflix movies and TV shows to discover conten
 
 ## Conclusion
 This project provides insights into Netflix's content library through data analysis and visualization. It helped develop practical skills in Python, data cleaning, exploratory data analysis and data visualization.
+
+## Project Visualizations
+
+### 1. Movies vs TV Shows on Netflix
+![Movies vs TV Shows](YOUR_IMAGE_FILENAME_1)
+
+### 2. Top 10 Countries on Netflix
+![Top 10 Countries](YOUR_IMAGE_FILENAME_2)
+
+### 3. Netflix Content Release Trends
+![Content Release Trends](YOUR_IMAGE_FILENAME_3)
+
+### 4. Top 10 Netflix Genres
+![Top 10 Genres](YOUR_IMAGE_FILENAME_4)
