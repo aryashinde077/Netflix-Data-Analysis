@@ -45,8 +45,8 @@ This project provides insights into Netflix's content library through data analy
 ### 2. Top 10 Countries on Netflix
 ![Top 10 Countries](Screenshot%202026-12-03%20192407.png)
 
-### 3. Netflix Content Release Trends
+### 3. Top 10 Netflix Genres
 ![Content Release Trends](Screenshot%202026-12-03%20192437.png)
 
-### 4. Top 10 Netflix Genres
+### 4. Netflix Content Release Trends
 ![Top 10 Genres](Screenshot%202026-12-03%20192546.png)
