@@ -37,6 +37,12 @@ This project focuses on analyzing Netflix movies and TV shows to discover conten
 ## Conclusion
 This project provides insights into Netflix's content library through data analysis and visualization. It helped develop practical skills in Python, data cleaning, exploratory data analysis and data visualization.
 
+## Dataset
+
+The cleaned dataset used in this project is available here:
+
+[Download Netflix Cleaned Dataset](https://raw.githubusercontent.com/aryashinde077/Netflix-Data-Analysis/refs/heads/main/Netflix_Cleaned_Dataset.csv)
+
 ## Project Visualizations
 
 ### 1. Movies vs TV Shows on Netflix
